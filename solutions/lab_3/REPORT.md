@@ -96,7 +96,7 @@ sticky bit, suid).
 
 Вывод sshd -T (фрагмент с изменёнными параметрами):
 
-[my_script.sh](./scripts/my_script.sh)
+[auth.log](./files/вывод sshd -T.log)
 
 Вывод who и ss -tnp (две SSH-сессии: root и mvp-1):
 
