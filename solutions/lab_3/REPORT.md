@@ -97,7 +97,7 @@ sticky bit, suid).
 Вывод sshd -T (фрагмент с изменёнными параметрами):
 
 <div align="center">
-  <img src="./screenshots/screen1.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Вывод_sshd_-T.png" alt="Скриншот 1" width="700">
 </div>
 
 
