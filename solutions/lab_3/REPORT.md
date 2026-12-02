@@ -108,10 +108,13 @@ sticky bit, suid).
   <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
 
-
 [ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 Команды scp (копирование файла на ВМ и с ВМ):
+
+<div align="center">
+  <img src="./screenshots/Команды_scp.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/команды_scp.ps1)
 
@@ -119,15 +122,27 @@ sticky bit, suid).
 
 Скрипт script31:
 
+<div align="center">
+  <img src="./screenshots/Скрипт_script31.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/скрипт_script31.sh)
 
 Запуск script31 (без root отказ, с sudo создаются u1–u5, повторный
 запуск пропускает существующих):
 
+<div align="center">
+  <img src="./screenshots/Запуск_script31.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/запуск_script31.log)
 
 Группа project, вывод id, фрагменты /etc/passwd, /etc/group и
 /etc/shadow:
+
+<div align="center">
+  <img src="./screenshots/Группа_project_вывод_id.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/группа_project.sh)
 
@@ -135,23 +150,43 @@ sticky bit, suid).
 
 Права и владельцы созданных каталогов и файлов (stat, ls -ld, ls -l):
 
+<div align="center">
+  <img src="./screenshots/Права_и_владельцы.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/права_и_владельцы_созданных_каталогов_и_файлов.sh)
 
 ### Часть 4. Аутентификация по ключам SSH
 
 Каталог ~/.ssh (режим 700) и файл authorized_keys (режим 600):
 
+<div align="center">
+  <img src="./screenshots/Каталог_~.ssh.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/каталог_~.ssh.sh)
 
 Изменённые параметры sshd (sshd -T):
+
+<div align="center">
+  <img src="./screenshots/Изменённые_параметры.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/измененные_параметры_sshd.sh)
 
 Проверка: вход root и вход по паролю отклоняются:
 
+<div align="center">
+  <img src="./screenshots/Проверка_вход_root.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/проверка_вход_root.ps1)
 
 Копирование script31 с ВМ по scp с аутентификацией по ключу:
+
+<div align="center">
+  <img src="./screenshots/Копирование_script31.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/копирование_script31.ps1)
 
@@ -159,18 +194,34 @@ sticky bit, suid).
 
 Файл /etc/sudoers.d/u1 (правило, записанное через visudo):
 
+<div align="center">
+  <img src="./screenshots/Файл_etc_sudoers.du1.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/файл_etc_sudoers.sh)
 
 Проверка ограничений под u1 (sudo -l, смена пароля u2, попытки для root,
 обход через passwd -S root):
 
+<div align="center">
+  <img src="./screenshots/Проверка_ограничений_под_u1.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/проверка_ограничений_под_u1.sh)
 
 Проверка файла: visudo -c и права 0440 (-r--r-----):
 
+<div align="center">
+  <img src="./screenshots/Проверка_файла_visudo.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/проверка_файла_visudo.sh)
 
 Цепочка PID–PPID от оболочки до PID 1 (ps и pstree -sp):
+
+<div align="center">
+  <img src="./screenshots/Цепочка_PID–PPID.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/цепочка_pid-ppid.sh)
 
@@ -180,15 +231,27 @@ sshd-session, который обслуживает SSH-соединение.
 
 Скрипт script32:
 
+<div align="center">
+  <img src="./screenshots/Скрипт_script32.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/скрипт_script32.sh)
 
 Запуск script32 через nohup (PID скрипта 12836, PPID равен PID оболочки
 12777):
 
+<div align="center">
+  <img src="./screenshots/Запуск_script32.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/запуск_script32_через_nohup.sh)
 
 Результаты эксперимента с SIGHUP после закрытия сессии (сначала запуск
 через &, затем через nohup):
+
+<div align="center">
+  <img src="./screenshots/Результаты_эксперимента.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/результаты_эксперимента_с_sighup.log)
 
@@ -203,19 +266,59 @@ sshd-session, который обслуживает SSH-соединение.
 
 Скрипт script_passport_v3.sh:
 
+<div align="center">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_1_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_2_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_3_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_4_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_5_часть.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/скрипт_script_passport_v3.sh)
 
 Запуск скрипта: с sudo, от пользователя из группы sudo и от пользователя
 u4 без прав (отказ, код выхода 1):
 
+<div align="center">
+  <img src="./screenshots/Запуск_скрипта_с_sudo.png" alt="Скриншот 1" width="700">
+</div>
+
 [ссылка](./files/запуск_скрипта_с_sudo_от_пользователя.sh)
 
 Отчёт inventory.txt:
+
+<div align="center">
+  <img src="./screenshots/Отчёт_inventory.txt_1_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Отчёт_inventory.txt_2_часть.png" alt="Скриншот 1" width="700">
+</div>
+
+<div align="center">
+  <img src="./screenshots/Отчёт_inventory.txt_3_часть.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/отчет_inventory_txt.log)
 
 Содержимое лога после двух запусков и проверка удаления временных
 файлов:
+
+<div align="center">
+  <img src="./screenshots/Содержимое_лога.png" alt="Скриншот 1" width="700">
+</div>
 
 [ссылка](./files/содержимое_лога_после_двух_запусков.log)
 
