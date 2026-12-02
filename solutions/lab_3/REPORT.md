@@ -376,21 +376,17 @@ u4 без прав (отказ, код выхода 1):
 ### 6. Приведите команду setfacl, которая даёт конкретному пользователю все права на файл, не делая его владельцем и не добавляя в группы. Как решить с помощью ACL задание 3 из Части 3?
 
 Команда для файла (вместо имя и файл подставляются свои):
-
-> setfacl -m u:имя:rwx файл
-
+```
+setfacl -m u:имя:rwx файл
+```
 Задание 3 (каталог /DATA/sec2) с помощью ACL:
-
-> mkdir /DATA/sec2
->
-> setfacl -m u:u1:rwx /DATA/sec2
->
-> setfacl -m u:u4:rx /DATA/sec2
->
-> setfacl -m u:u5:rx /DATA/sec2
->
-> chmod o-rwx /DATA/sec2
-
+```
+mkdir /DATA/sec2
+setfacl -m u:u1:rwx /DATA/sec2
+setfacl -m u:u4:rx /DATA/sec2
+setfacl -m u:u5:rx /DATA/sec2
+chmod o-rwx /DATA/sec2
+```
 u1 получает чтение, запись и удаление, u4 и u5 только чтение, а у
 остальных пользователей права убраны командой chmod o-rwx.
 Дополнительные группы при этом не нужны.
