@@ -100,13 +100,12 @@ sticky bit, suid).
   <img src="./screenshots/Вывод_sshd_-T.png" alt="Скриншот 1" width="700">
 </div>
 
-
 [ссылка](./files/вывод_sshd_-T.log)
 
 Вывод who и ss -tnp (две SSH-сессии: root и mvp-1):
 
 <div align="center">
-  <img src="./screenshots/screen1.png" alt="Скриншот 2" width="700">
+  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
 
 
