@@ -115,66 +115,55 @@ sticky bit, suid).
 Запуск script31 (без root отказ, с sudo создаются u1–u5, повторный
 запуск пропускает существующих):
 
-<img src="./images/media/image5.png"
-style="width:5.51043in;height:3.49587in" />
+[auth.log](./files/запуск_script31.log)
 
 Группа project, вывод id, фрагменты /etc/passwd, /etc/group и
 /etc/shadow:
 
-<img src="./images/media/image6.png"
-style="width:6.29921in;height:3.12879in" />
+[users_setup.sh](./files/группа_project.sh)
 
 ### Часть 3. Права на файлы и каталоги
 
 Права и владельцы созданных каталогов и файлов (stat, ls -ld, ls -l):
 
-<img src="./images/media/image7.png"
-style="width:6.29921in;height:2.36286in" />
+[users_setup.sh](./files/права_и_владельцы_созданных_каталогов_и_файлов.sh)
 
 ### Часть 4. Аутентификация по ключам SSH
 
 Каталог ~/.ssh (режим 700) и файл authorized_keys (режим 600):
 
-<img src="./images/media/image8.png"
-style="width:6.29921in;height:1.31685in" />
+[users_setup.sh](./files/каталог_~.ssh.sh)
 
 Изменённые параметры sshd (sshd -T):
 
-<img src="./images/media/image9.png"
-style="width:6.29921in;height:1.26416in" />
+[users_setup.sh](./files/измененные_параметры_sshd.sh)
 
 Проверка: вход root и вход по паролю отклоняются:
 
-<img src="./images/media/image10.png"
-style="width:6.29921in;height:0.59172in" />
+[users_setup.sh](./files/проверка_вход_root.ps1)
 
 Копирование script31 с ВМ по scp с аутентификацией по ключу:
 
-<img src="./images/media/image11.png"
-style="width:6.29921in;height:0.46015in" />
+[users_setup.sh](./files/копирование_script31.ps1)
 
 ### Часть 5. su, sudo, процессы и фоновый запуск
 
 Файл /etc/sudoers.d/u1 (правило, записанное через visudo):
 
-<img src="./images/media/image12.png"
-style="width:6.29921in;height:0.58356in" />
+[users_setup.sh](./files/файл_etc_sudoers.sh)
 
 Проверка ограничений под u1 (sudo -l, смена пароля u2, попытки для root,
 обход через passwd -S root):
 
-<img src="./images/media/image13.png"
-style="width:6.29921in;height:3.0359in" />
+[users_setup.sh](./files/проверка_ограничений_под_u1.sh)
 
 Проверка файла: visudo -c и права 0440 (-r--r-----):
 
-<img src="./images/media/image14.png"
-style="width:6.29921in;height:1.1638in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Цепочка PID–PPID от оболочки до PID 1 (ps и pstree -sp):
 
-<img src="./images/media/image15.png"
-style="width:6.29921in;height:1.77771in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Цепочка: bash (11114) → sshd-session (11113) → sshd-session \[priv\]
 (11104) → sshd (8845) → systemd (1). Родитель оболочки — процесс
@@ -182,20 +171,17 @@ sshd-session, который обслуживает SSH-соединение.
 
 Скрипт script32:
 
-<img src="./images/media/image16.png"
-style="width:6.29921in;height:0.92982in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Запуск script32 через nohup (PID скрипта 12836, PPID равен PID оболочки
 12777):
 
-<img src="./images/media/image17.png"
-style="width:6.29921in;height:1.888in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Результаты эксперимента с SIGHUP после закрытия сессии (сначала запуск
 через &, затем через nohup):
 
-<img src="./images/media/image18.png"
-style="width:6.29921in;height:4.3557in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Итоги эксперимента:
 
@@ -208,43 +194,21 @@ style="width:6.29921in;height:4.3557in" />
 
 Скрипт script_passport_v3.sh:
 
-<img src="./images/media/image19.png"
-style="width:5.16338in;height:5.88287in" />
-
-<img src="./images/media/image20.png"
-style="width:6.60448in;height:4.58297in" />
-
-<img src="./images/media/image21.png"
-style="width:6.14712in;height:5.08955in" />
-
-<img src="./images/media/image22.png"
-style="width:6.29921in;height:4.66766in" />
-
-<img src="./images/media/image23.png"
-style="width:6.20453in;height:0.88878in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Запуск скрипта: с sudo, от пользователя из группы sudo и от пользователя
 u4 без прав (отказ, код выхода 1):
 
-<img src="./images/media/image24.png"
-style="width:5.11194in;height:1.58542in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Отчёт inventory.txt:
 
-<img src="./images/media/image25.png"
-style="width:6.66974in;height:5.97015in" />
-
-<img src="./images/media/image26.png"
-style="width:6.29653in;height:5.52985in" />
-
-<img src="./images/media/image27.png"
-style="width:6.68432in;height:2.66418in" />
+[users_setup.sh](./files/users_setup.sh)
 
 Содержимое лога после двух запусков и проверка удаления временных
 файлов:
 
-<img src="./images/media/image28.png"
-style="width:6.29921in;height:0.71208in" />
+[users_setup.sh](./files/users_setup.sh)
 
 ---
 
