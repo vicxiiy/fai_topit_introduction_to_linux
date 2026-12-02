@@ -96,9 +96,19 @@ sticky bit, suid).
 
 Вывод sshd -T (фрагмент с изменёнными параметрами):
 
+<div align="center">
+  <img src="./screenshots/screen1.png" alt="Скриншот 1" width="700">
+</div>
+
+
 [ссылка](./files/вывод_sshd_-T.log)
 
 Вывод who и ss -tnp (две SSH-сессии: root и mvp-1):
+
+<div align="center">
+  <img src="./screenshots/screen1.png" alt="Скриншот 2" width="700">
+</div>
+
 
 [ссылка](./files/вывод_who_и_ss_-tnp.log)
 
