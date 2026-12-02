@@ -115,55 +115,55 @@ sticky bit, suid).
 Запуск script31 (без root отказ, с sudo создаются u1–u5, повторный
 запуск пропускает существующих):
 
-[auth.log](./files/запуск_script31.log)
+[ссылка](./files/запуск_script31.log)
 
 Группа project, вывод id, фрагменты /etc/passwd, /etc/group и
 /etc/shadow:
 
-[users_setup.sh](./files/группа_project.sh)
+[ссылка](./files/группа_project.sh)
 
 ### Часть 3. Права на файлы и каталоги
 
 Права и владельцы созданных каталогов и файлов (stat, ls -ld, ls -l):
 
-[users_setup.sh](./files/права_и_владельцы_созданных_каталогов_и_файлов.sh)
+[ссылка](./files/права_и_владельцы_созданных_каталогов_и_файлов.sh)
 
 ### Часть 4. Аутентификация по ключам SSH
 
 Каталог ~/.ssh (режим 700) и файл authorized_keys (режим 600):
 
-[users_setup.sh](./files/каталог_~.ssh.sh)
+[ссылка](./files/каталог_~.ssh.sh)
 
 Изменённые параметры sshd (sshd -T):
 
-[users_setup.sh](./files/измененные_параметры_sshd.sh)
+[ссылка](./files/измененные_параметры_sshd.sh)
 
 Проверка: вход root и вход по паролю отклоняются:
 
-[users_setup.sh](./files/проверка_вход_root.ps1)
+[ссылка](./files/проверка_вход_root.ps1)
 
 Копирование script31 с ВМ по scp с аутентификацией по ключу:
 
-[users_setup.sh](./files/копирование_script31.ps1)
+[ссылка](./files/копирование_script31.ps1)
 
 ### Часть 5. su, sudo, процессы и фоновый запуск
 
 Файл /etc/sudoers.d/u1 (правило, записанное через visudo):
 
-[users_setup.sh](./files/файл_etc_sudoers.sh)
+[ссылка](./files/файл_etc_sudoers.sh)
 
 Проверка ограничений под u1 (sudo -l, смена пароля u2, попытки для root,
 обход через passwd -S root):
 
-[users_setup.sh](./files/проверка_ограничений_под_u1.sh)
+[ссылка](./files/проверка_ограничений_под_u1.sh)
 
 Проверка файла: visudo -c и права 0440 (-r--r-----):
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/проверка_файла_visudo.sh)
 
 Цепочка PID–PPID от оболочки до PID 1 (ps и pstree -sp):
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/цепочка_pid-ppid.sh)
 
 Цепочка: bash (11114) → sshd-session (11113) → sshd-session \[priv\]
 (11104) → sshd (8845) → systemd (1). Родитель оболочки — процесс
@@ -171,17 +171,17 @@ sshd-session, который обслуживает SSH-соединение.
 
 Скрипт script32:
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/скрипт_script32.sh)
 
 Запуск script32 через nohup (PID скрипта 12836, PPID равен PID оболочки
 12777):
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/запуск_script32_через_nohup.sh)
 
 Результаты эксперимента с SIGHUP после закрытия сессии (сначала запуск
 через &, затем через nohup):
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/результаты_эксперимента_с_sighup.log)
 
 Итоги эксперимента:
 
@@ -194,21 +194,21 @@ sshd-session, который обслуживает SSH-соединение.
 
 Скрипт script_passport_v3.sh:
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/скрипт_script_passport_v3.sh)
 
 Запуск скрипта: с sudo, от пользователя из группы sudo и от пользователя
 u4 без прав (отказ, код выхода 1):
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/запуск_скрипта_с_sudo_от_пользователя.sh)
 
 Отчёт inventory.txt:
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/отчет_inventory_txt.log)
 
 Содержимое лога после двух запусков и проверка удаления временных
 файлов:
 
-[users_setup.sh](./files/users_setup.sh)
+[ссылка](./files/содержимое_лога_после_двух_запусков.log)
 
 ---
 
