@@ -96,21 +96,21 @@ sticky bit, suid).
 
 Вывод sshd -T (фрагмент с изменёнными параметрами):
 
-[auth.log](./files/вывод_sshd_-T.log)
+[ссылка](./files/вывод_sshd_-T.log)
 
 Вывод who и ss -tnp (две SSH-сессии: root и mvp-1):
 
-<img src="./images/media/image2.png"
-style="width:6.29921in;height:1.54048in" />
+[ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 Команды scp (копирование файла на ВМ и с ВМ):
 
-<img src="./images/media/image3.png"
-style="width:6.29921in;height:1.34415in" />**Часть 2. Пользователи и
-группы**Скрипт script31:
+[ссылка](./files/команды_scp.ps1)
 
-<img src="./images/media/image4.png"
-style="width:6.29921in;height:5.72798in" />
+### Часть 2. Пользователи и группы
+
+Скрипт script31:
+
+[ссылка](./files/скрипт_script31.sh)
 
 Запуск script31 (без root отказ, с sudo создаются u1–u5, повторный
 запуск пропускает существующих):
