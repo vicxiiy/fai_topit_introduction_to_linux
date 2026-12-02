@@ -113,7 +113,7 @@ sticky bit, suid).
 Команды scp (копирование файла на ВМ и с ВМ):
 
 <div align="center">
-  <img src="./screenshots/Команды_scp.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Команды_scp.png" alt="Скриншот 3" width="700">
 </div>
 
 [ссылка](./files/команды_scp.ps1)
@@ -123,7 +123,7 @@ sticky bit, suid).
 Скрипт script31:
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script31.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script31.png" alt="Скриншот 4" width="700">
 </div>
 
 [ссылка](./files/скрипт_script31.sh)
@@ -132,7 +132,7 @@ sticky bit, suid).
 запуск пропускает существующих):
 
 <div align="center">
-  <img src="./screenshots/Запуск_script31.png" alt="Скриншот 1" width="600">
+  <img src="./screenshots/Запуск_script31.png" alt="Скриншот 5" width="700">
 </div>
 
 [ссылка](./files/запуск_script31.log)
@@ -141,7 +141,7 @@ sticky bit, suid).
 /etc/shadow:
 
 <div align="center">
-  <img src="./screenshots/Группа_project_вывод_id.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Группа_project_вывод_id.png" alt="Скриншот 6" width="700">
 </div>
 
 [ссылка](./files/группа_project.sh)
@@ -151,7 +151,7 @@ sticky bit, suid).
 Права и владельцы созданных каталогов и файлов (stat, ls -ld, ls -l):
 
 <div align="center">
-  <img src="./screenshots/Права_и_владельцы.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Права_и_владельцы.png" alt="Скриншот 7" width="700">
 </div>
 
 [ссылка](./files/права_и_владельцы_созданных_каталогов_и_файлов.sh)
@@ -161,7 +161,7 @@ sticky bit, suid).
 Каталог ~/.ssh (режим 700) и файл authorized_keys (режим 600):
 
 <div align="center">
-  <img src="./screenshots/Каталог_~.ssh.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Каталог_~.ssh.png" alt="Скриншот 8" width="700">
 </div>
 
 [ссылка](./files/каталог_~.ssh.sh)
@@ -169,7 +169,7 @@ sticky bit, suid).
 Изменённые параметры sshd (sshd -T):
 
 <div align="center">
-  <img src="./screenshots/Изменённые_параметры.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Изменённые_параметры.png" alt="Скриншот 9" width="700">
 </div>
 
 [ссылка](./files/измененные_параметры_sshd.sh)
@@ -177,7 +177,7 @@ sticky bit, suid).
 Проверка: вход root и вход по паролю отклоняются:
 
 <div align="center">
-  <img src="./screenshots/Проверка_вход_root.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Проверка_вход_root.png" alt="Скриншот 10" width="700">
 </div>
 
 [ссылка](./files/проверка_вход_root.ps1)
@@ -185,7 +185,7 @@ sticky bit, suid).
 Копирование script31 с ВМ по scp с аутентификацией по ключу:
 
 <div align="center">
-  <img src="./screenshots/Копирование_script31.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Копирование_script31.png" alt="Скриншот 11" width="700">
 </div>
 
 [ссылка](./files/копирование_script31.ps1)
@@ -195,7 +195,7 @@ sticky bit, suid).
 Файл /etc/sudoers.d/u1 (правило, записанное через visudo):
 
 <div align="center">
-  <img src="./screenshots/Файл_etc_sudoers.du1.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Файл_etc_sudoers.du1.png" alt="Скриншот 12" width="700">
 </div>
 
 [ссылка](./files/файл_etc_sudoers.sh)
@@ -204,7 +204,7 @@ sticky bit, suid).
 обход через passwd -S root):
 
 <div align="center">
-  <img src="./screenshots/Проверка_ограничений_под_u1.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Проверка_ограничений_под_u1.png" alt="Скриншот 13" width="700">
 </div>
 
 [ссылка](./files/проверка_ограничений_под_u1.sh)
@@ -212,7 +212,7 @@ sticky bit, suid).
 Проверка файла: visudo -c и права 0440 (-r--r-----):
 
 <div align="center">
-  <img src="./screenshots/Проверка_файла_visudo.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Проверка_файла_visudo.png" alt="Скриншот 14" width="700">
 </div>
 
 [ссылка](./files/проверка_файла_visudo.sh)
@@ -220,7 +220,7 @@ sticky bit, suid).
 Цепочка PID–PPID от оболочки до PID 1 (ps и pstree -sp):
 
 <div align="center">
-  <img src="./screenshots/Цепочка_PID–PPID.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Цепочка_PID–PPID.png" alt="Скриншот 15" width="700">
 </div>
 
 [ссылка](./files/цепочка_pid-ppid.sh)
@@ -232,7 +232,7 @@ sshd-session, который обслуживает SSH-соединение.
 Скрипт script32:
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script32.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script32.png" alt="Скриншот 16" width="700">
 </div>
 
 [ссылка](./files/скрипт_script32.sh)
@@ -241,7 +241,7 @@ sshd-session, который обслуживает SSH-соединение.
 12777):
 
 <div align="center">
-  <img src="./screenshots/Запуск_script32.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Запуск_script32.png" alt="Скриншот 17" width="700">
 </div>
 
 [ссылка](./files/запуск_script32_через_nohup.sh)
@@ -250,7 +250,7 @@ sshd-session, который обслуживает SSH-соединение.
 через &, затем через nohup):
 
 <div align="center">
-  <img src="./screenshots/Результаты_эксперимента.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Результаты_эксперимента.png" alt="Скриншот 18" width="700">
 </div>
 
 [ссылка](./files/результаты_эксперимента_с_sighup.log)
@@ -267,23 +267,23 @@ sshd-session, который обслуживает SSH-соединение.
 Скрипт script_passport_v3.sh:
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script_passport_v3.sh_1_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_1_часть.png" alt="Скриншот 19" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script_passport_v3.sh_2_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_2_часть.png" alt="Скриншот 20" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script_passport_v3.sh_3_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_3_часть.png" alt="Скриншот 21" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script_passport_v3.sh_4_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_4_часть.png" alt="Скриншот 22" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Скрипт_script_passport_v3.sh_5_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Скрипт_script_passport_v3.sh_5_часть.png" alt="Скриншот 23" width="700">
 </div>
 
 [ссылка](./files/скрипт_script_passport_v3.sh)
@@ -292,7 +292,7 @@ sshd-session, который обслуживает SSH-соединение.
 u4 без прав (отказ, код выхода 1):
 
 <div align="center">
-  <img src="./screenshots/Запуск_скрипта_с_sudo.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Запуск_скрипта_с_sudo.png" alt="Скриншот 24" width="700">
 </div>
 
 [ссылка](./files/запуск_скрипта_с_sudo_от_пользователя.sh)
@@ -300,15 +300,15 @@ u4 без прав (отказ, код выхода 1):
 Отчёт inventory.txt:
 
 <div align="center">
-  <img src="./screenshots/Отчёт_inventory.txt_1_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Отчёт_inventory.txt_1_часть.png" alt="Скриншот 25" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Отчёт_inventory.txt_2_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Отчёт_inventory.txt_2_часть.png" alt="Скриншот 26" width="700">
 </div>
 
 <div align="center">
-  <img src="./screenshots/Отчёт_inventory.txt_3_часть.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Отчёт_inventory.txt_3_часть.png" alt="Скриншот 27" width="700">
 </div>
 
 [ссылка](./files/отчет_inventory_txt.log)
@@ -317,7 +317,7 @@ u4 без прав (отказ, код выхода 1):
 файлов:
 
 <div align="center">
-  <img src="./screenshots/Содержимое_лога.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Содержимое_лога.png" alt="Скриншот 28" width="700">
 </div>
 
 [ссылка](./files/содержимое_лога_после_двух_запусков.log)
