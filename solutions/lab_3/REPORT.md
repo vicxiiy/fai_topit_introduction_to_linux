@@ -132,7 +132,7 @@ sticky bit, suid).
 запуск пропускает существующих):
 
 <div align="center">
-  <img src="./screenshots/Запуск_script31.png" alt="Скриншот 1" width="700">
+  <img src="./screenshots/Запуск_script31.png" alt="Скриншот 1" width="600">
 </div>
 
 [ссылка](./files/запуск_script31.log)
