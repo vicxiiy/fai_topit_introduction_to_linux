@@ -1,0 +1,10 @@
+root@debian1:~# read -rp "Type 'I AM SURE' to delete all containers: " ans; if [ "$ans" = "I AM SURE" ]; then docker ps -aq | xargs -r docker rm -f; else echo "CANCELED"; fi
+Type 'I AM SURE' to delete all containers: no
+CANCELED
+root@debian1:~# read -rp "Type 'I AM SURE' to delete all containers: " ans; if [ "$ans" = "I AM SURE" ]; then docker ps -aq | xargs -r docker rm -f; else echo "CANCELED"; fi
+Type 'I AM SURE' to delete all containers: I AM SURE
+4022500d458d
+8f09a65460ff
+5e77e312fe55
+root@debian1:~# read -rp "Type 'I AM SURE' to delete all containers: " ans; if [ "$ans" = "I AM SURE" ]; then docker ps -aq | xargs -r docker rm -f; else echo "CANCELED"; fi
+Type 'I AM SURE' to delete all containers: I AM SURE
