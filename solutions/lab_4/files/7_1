@@ -1,0 +1,2 @@
+root@debian1:~# su -s /bin/bash nobody -c "./script_passport_v4.sh"
+bash: line 1: ./script_passport_v4.sh: Permission denied
