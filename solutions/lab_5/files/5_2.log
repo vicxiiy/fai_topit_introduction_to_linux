@@ -1,0 +1,33 @@
+root@debian1:~# chmod 600 /wp/db.env /wp/wp.env
+root@debian1:~# ls -l /wp/*.env && cat /wp/db.env && cat /wp/wp.env
+-rw------- 1 root root  89 Dec 16 23:16 /wp/db.env
+-rw------- 1 root root 101 Dec 16 23:16 /wp/wp.env
+MYSQL_ROOT_PASSWORD=rootpass
+MYSQL_DATABASE=wpdb
+MYSQL_USER=wpuser
+MYSQL_PASSWORD=wppass
+WORDPRESS_DB_HOST=wp_db
+WORDPRESS_DB_NAME=wpdb
+WORDPRESS_DB_USER=wpuser
+WORDPRESS_DB_PASSWORD=wppass
+root@debian1:~# WP_IMG=$(docker images --format '{{.Repository}}:{{.Tag}}' | grep '^wordpress:' | head -n 1)
+root@debian1:~# docker run -d --name wp_db --network wp_net --memory=512m --cpus=0.5 -v /wp/db_data:/var/lib/mysql --env-file /wp/db.env mysql:8.0
+762615532bd3daef90bf395ce07df587cde0b9c17f58c1d9baa904e831730379
+root@debian1:~# sleep 15
+root@debian1:~# docker run -d --name wp_web --network wp_net --memory=512m --cpus=0.5 -p 8080:80 -v /wp/wp_data:/var/www/html/wp-content --env-file /wp/wp.env "$WP_IMG"
+e1acc63d46b8f93cc1052872fbdf4d0d40bb237e0bef4b791c5a11380576b612
+root@debian1:~# sleep 5
+docker ps
+docker inspect wp_db | grep -E '"Memory":|"NanoCpus":'
+curl -I http://localhost:8080
+CONTAINER ID   IMAGE                         COMMAND                  CREATED          STATUS          PORTS                                     NAMES
+e1acc63d46b8   wordpress:6.8-php8.3-apache   "docker-entrypoint.s…"   21 seconds ago   Up 21 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   wp_web
+762615532bd3   mysql:8.0                     "docker-entrypoint.s…"   3 minutes ago    Up 3 minutes    3306/tcp, 33060/tcp                       wp_db
+            "Memory": 536870912,
+            "NanoCpus": 500000000,
+HTTP/1.1 200 OK
+Date: Wed, 16 Dec 2026 20:21:19 GMT
+Server: Apache/2.4.65 (Debian)
+X-Powered-By: PHP/8.3.28
+Link: <http://127.0.0.1:8080/index.php?rest_route=/>; rel="https://api.w.org/"
+Content-Type: text/html; charset=UTF-8
