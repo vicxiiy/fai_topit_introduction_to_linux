@@ -1,0 +1,28 @@
+root@debian1:~/my_docker# cat Dockerfile && docker images && docker image history my_ubuntu_nano && docker image history my-ubuntu:1.0
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y nano iputils-ping && rm -rf /var/lib/apt/lists/*
+CMD ["/bin/bash"]
+                                                                                                                                    i Info →   U  In Use
+IMAGE                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest      8c1bdbe92e92       25.9kB         9.49kB
+my-ubuntu:1.0           a21c4668320f        121MB         30.4MB
+my_ubuntu_nano:latest   b01bd56615aa        240MB         75.7MB
+nginx:latest            de707b1306d4        255MB         69.8MB
+ubuntu:latest           a8417def3fc3        163MB         45.9MB
+IMAGE          CREATED         CREATED BY                                      SIZE      COMMENT
+b01bd56615aa   5 minutes ago   /bin/bash                                       47.8MB
+a8417def3fc3   3 weeks ago     umoci raw add-layer --image /home/buildd/roc…   12.3kB    Add rock control metadata
+<missing>      3 weeks ago     umoci config --image /home/buildd/rockcraft-…   0B        Set annotations
+<missing>      3 weeks ago     umoci config --image /home/buildd/rockcraft-…   0B        Set labels
+<missing>      3 weeks ago     umoci config --image /home/buildd/rockcraft-…   0B        Set default PATH for bare-based rock
+<missing>      3 weeks ago     umoci config --image /home/buildd/rockcraft-…   0B        Set default commands
+<missing>      3 weeks ago     umoci config --image /home/buildd/rockcraft-…   0B        Set entrypoint
+<missing>      3 weeks ago     umoci raw add-layer --image /home/buildd/roc…   117MB
+IMAGE          CREATED         CREATED BY                                      SIZE      COMMENT
+a21c4668320f   3 minutes ago   CMD ["/bin/bash"]                               0B        buildkit.dockerfile.v0
+<missing>      3 minutes ago   RUN /bin/sh -c apt-get update && apt-get ins…   2.45MB    buildkit.dockerfile.v0
+<missing>      46 hours ago    /bin/sh -c #(nop)  CMD ["/bin/bash"]            0B
+<missing>      46 hours ago    /bin/sh -c #(nop) ADD file:386e8095830c34a79…   87.7MB
+<missing>      46 hours ago    /bin/sh -c #(nop)  LABEL org.opencontainers.…   0B
+<missing>      46 hours ago    /bin/sh -c #(nop)  ARG LAUNCHPAD_BUILD_ARCH     0B
+<missing>      46 hours ago    /bin/sh -c #(nop)  ARG RELEASE                  0B
