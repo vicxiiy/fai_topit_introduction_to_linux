@@ -1,0 +1,7 @@
+root@debian1:~# docker stats --no-stream
+CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O     PIDS
+8ad6178f18f4   web3      0.00%     2.652MiB / 256MiB     1.04%     3.84kB / 126B   0B / 12.3kB   2
+0765c99fdb4d   web2      0.00%     2.668MiB / 1.928GiB   0.14%     4.27kB / 126B   0B / 20.5kB   2
+root@debian1:~# docker inspect web3 | grep -E '"Memory":|"IPAddress":'
+            "Memory": 268435456,
+                    "IPAddress": "172.17.0.3",
