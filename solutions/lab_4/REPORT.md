@@ -121,7 +121,9 @@ mount /dev/sdb1 /mnt/disk1
   <img src="./photos/1_1.bmp" alt="Скриншот_1" width="700">
 </div>
 
+<div align="center">
 [ссылка](./files/1_1.log)
+</div>
 
 Проверка записи файла на новую ФС и вывод df -h (/dev/sdb1 смонтирован в
 /mnt/disk1, размер 974M):
