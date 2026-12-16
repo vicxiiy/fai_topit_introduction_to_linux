@@ -1,0 +1,19 @@
+root@debian1:~# docker create --name web1 nginx
+027384135d5f53a54823ae3afd97ec286192db6f6c3c87c8d69080e73c32ef99
+root@debian1:~# docker ps
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+root@debian1:~# docker ps -a
+CONTAINER ID   IMAGE         COMMAND                  CREATED          STATUS                      PORTS     NAMES
+027384135d5f   nginx         "/docker-entrypoint.…"   15 seconds ago   Created                               web1
+305d2a2d1b33   hello-world   "/hello"                 16 minutes ago   Exited (0) 16 minutes ago             nostalgic_goldberg
+root@debian1:~# docker start web1
+web1
+root@debian1:~# docker ps
+CONTAINER ID   IMAGE     COMMAND                  CREATED          STATUS         PORTS     NAMES
+027384135d5f   nginx     "/docker-entrypoint.…"   39 seconds ago   Up 6 seconds   80/tcp    web1
+root@debian1:~# docker stop web1
+web1
+root@debian1:~# docker ps -a
+CONTAINER ID   IMAGE         COMMAND                  CREATED          STATUS                      PORTS     NAMES
+027384135d5f   nginx         "/docker-entrypoint.…"   52 seconds ago   Exited (0) 6 seconds ago              web1
+305d2a2d1b33   hello-world   "/hello"                 17 minutes ago   Exited (0) 17 minutes ago             nostalgic_goldberg
