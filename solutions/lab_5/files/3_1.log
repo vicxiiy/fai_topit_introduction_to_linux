@@ -1,0 +1,24 @@
+root@debian1:~# docker diff base | head -n 20
+C /var
+C /var/lib
+C /var/lib/apt
+C /var/lib/apt/extended_states
+C /var/lib/apt/lists
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute_multiverse_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_resolute-security_restricted_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-updates_universe_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/auxfiles
+A /var/lib/apt/lists/lock
+A /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_resolute-security_main_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_resolute-security_universe_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-backports_universe_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute_restricted_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute_universe_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-backports_InRelease
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-updates_InRelease
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-updates_main_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute-updates_multiverse_binary-amd64_Packages.lz4
+A /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_resolute_InRelease
+root@debian1:~# docker diff base | grep "/usr/bin/nano"
+A /usr/bin/nano
+root@debian1:~# docker run --rm ubuntu which nano
