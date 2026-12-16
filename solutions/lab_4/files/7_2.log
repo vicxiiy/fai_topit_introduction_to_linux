@@ -1,0 +1,74 @@
+root@debian1:~# ./script_passport_v4.sh
+Done. Report saved to: PASSPORT/inventory.txt
+root@debian1:~# ./script_passport_v4.sh
+Done. Report saved to: PASSPORT/inventory.txt
+root@debian1:~# ls -la pp_*.tmp
+ls: cannot access 'pp_*.tmp': No such file or directory
+root@debian1:~# cat PASSPORT/passport.log
+2026-12-16 16:05:39 script_passport_v4.sh run by root, report format v4, report: PASSPORT/inventory.txt
+2026-12-16 16:05:48 script_passport_v4.sh run by root, report format v4, report: PASSPORT/inventory.txt
+root@debian1:~# tail -n 65 PASSPORT/inventory.txt
+/dev/sdh     2G         512            4194304          VBOX HARDDISK
+/dev/sdi     2G         512            4194304          VBOX HARDDISK
+
+--- Partitions ---
+Partition      ParentDisk   Size       TableType  PARTUUID
+/dev/sda1      /dev/sda     18.9G      dos        74bbe753-01
+/dev/sda2      /dev/sda     1K         dos        74bbe753-02
+/dev/sda5      /dev/sda     1.1G       dos        74bbe753-05
+/dev/sdb1      /dev/sdb     2G         gpt        2e3b98d8-c6da-4b37-8fa5-9f73cc7a86ad
+/dev/sdd1      /dev/sdd     2G         gpt        6634fd30-c9f7-4774-9e3a-807767261ce8
+/dev/sde1      /dev/sde     2G         gpt        17c5b459-1e46-42c6-8825-1e8c3100cb2a
+/dev/sdf1      /dev/sdf     2G         gpt        dbc9bb5f-ad2e-40f2-a40a-64266ca0b731
+/dev/sdg1      /dev/sdg     2G         gpt        9fba66f4-4d2e-4104-83b9-b929574889be
+/dev/sdh1      /dev/sdh     2G         gpt        00bc392b-360a-41e8-a1a4-225c5ba5126c
+/dev/sdi1      /dev/sdi     2G         gpt        6c60579e-603f-4b88-94b4-2b186678bdf6
+
+--- Filesystems ---
+Device                     FSType   UUID                                   Label          Size       Used       Use%
+/dev/sda                   --       --                                     --             —        —        —
+/dev/sda1                  ext4     a211d7ec-d2e2-41c6-b5d1-6b6de761ba74   --             19G        6.3G       36%
+/dev/sda2                  --       --                                     --             —        —        —
+/dev/sda5                  swap     038a6fce-c605-482d-b110-fe75033db986   --             —        —        —
+/dev/sdb                   --       --                                     --             —        —        —
+/dev/sdb1                  LVM2_member bkoMNn-Aqzp-jAfr-7GXL-5io2-ygGQ-rPUzB8 --             —        —        —
+/dev/mapper/gr01-lv_linear ext4     07db2667-d65b-4c2d-a62b-b345f6321c5d   --             3.9G       800K       1%
+/dev/sdc                   --       --                                     --             —        —        —
+/dev/sdd                   --       --                                     --             —        —        —
+/dev/sdd1                  LVM2_member hhKAKF-uP1d-tTdH-1EFn-RWtl-Eo08-7ILvdx --             —        —        —
+/dev/mapper/gr01-lv_linear ext4     07db2667-d65b-4c2d-a62b-b345f6321c5d   --             3.9G       800K       1%
+/dev/sde                   --       --                                     --             —        —        —
+/dev/sde1                  LVM2_member GYEmn8-VuIo-xa4S-p221-0dKZ-rsem-9hOrIO --             —        —        —
+/dev/mapper/gr01-lv_linear ext4     07db2667-d65b-4c2d-a62b-b345f6321c5d   --             3.9G       800K       1%
+/dev/sdf                   --       --                                     --             —        —        —
+/dev/sdf1                  LVM2_member dZbEqB-h1BL-BuRn-sEBu-feIh-k5Ho-Jpbhci --             —        —        —
+/dev/mapper/gr02-lv_stripe ext4     a24b0798-c95f-46bf-afb8-d39d9d55700c   --             3.9G       1.1M       1%
+/dev/sdg                   --       --                                     --             —        —        —
+/dev/sdg1                  LVM2_member I6o3gZ-kgO7-LhI4-9f45-lVeP-LnFk-XZRFKf --             —        —        —
+/dev/mapper/gr02-lv_stripe ext4     a24b0798-c95f-46bf-afb8-d39d9d55700c   --             3.9G       1.1M       1%
+/dev/sdh                   --       --                                     --             —        —        —
+/dev/sdh1                  LVM2_member otdn4L-G8XQ-wMXe-Atek-2i70-iQcc-mzL08z --             —        —        —
+/dev/mapper/gr03-lv_mirror_rmeta_0 --       --                                     --             —        —        —
+/dev/mapper/gr03-lv_mirror ext4     73864344-836b-4789-ba16-d7f7efa96d9b   --             974M       284K       1%
+/dev/mapper/gr03-lv_mirror_rimage_0 --       --                                     --             —        —        —
+/dev/mapper/gr03-lv_mirror ext4     73864344-836b-4789-ba16-d7f7efa96d9b   --             974M       284K       1%
+/dev/sdi                   --       --                                     --             —        —        —
+/dev/sdi1                  LVM2_member 2Y11jU-WzN2-VGeS-CT3N-FAts-ygau-JI0B4e --             —        —        —
+/dev/mapper/gr03-lv_mirror_rmeta_1 --       --                                     --             —        —        —
+/dev/mapper/gr03-lv_mirror ext4     73864344-836b-4789-ba16-d7f7efa96d9b   --             974M       284K       1%
+/dev/mapper/gr03-lv_mirror_rimage_1 --       --                                     --             —        —        —
+/dev/mapper/gr03-lv_mirror ext4     73864344-836b-4789-ba16-d7f7efa96d9b   --             974M       284K       1%
+
+--- Mount points ---
+Mounted block filesystems:
+Source                       MountPoint           FSType     Options
+/dev/sda1                    /                    ext4       rw,relatime,errors=remount-ro
+/dev/mapper/gr01-lv_linear   /mnt/vol1            ext4       rw,relatime
+/dev/mapper/gr02-lv_stripe   /mnt/vol2            ext4       rw,relatime,stripe=32
+/dev/mapper/gr03-lv_mirror   /mnt/vol3            ext4       rw,relatime
+
+Unmounted /etc/fstab entries:
+  /dev/sr0 -> /media/cdrom0 (udf,iso9660) [NOT MOUNTED]
+
+--- LVM ---
+LVM не используется
