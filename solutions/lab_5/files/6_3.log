@@ -1,0 +1,9 @@
+root@debian1:/home/vicxiiy# mv /usr/bin/docker /usr/bin/docker.bak
+root@debian1:/home/vicxiiy# ./script_passport_v5.sh -o PASSPORT/inventory_nodocker.txt
+Done. Report saved to: PASSPORT/inventory_nodocker.txt
+root@debian1:/home/vicxiiy# mv /usr/bin/docker.bak /usr/bin/docker
+root@debian1:/home/vicxiiy# tail -n 5 PASSPORT/inventory_nodocker.txt
+LVM не используется
+
+--- Docker ---
+Docker не установлен
