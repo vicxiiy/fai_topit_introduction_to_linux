@@ -1,0 +1,30 @@
+root@debian1:~# fdisk -l /dev/sdb
+Disk /dev/sdb: 2 GiB, 2147483648 bytes, 4194304 sectors
+Disk model: VBOX HARDDISK
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: E0BBFE38-A2DF-48F9-8DD0-3589087F27B9
+
+Device     Start     End Sectors Size Type
+/dev/sdb1   2048 4192255 4190208   2G Linux filesystem
+root@debian1:~# e2fsck -f /dev/sdb1
+e2fsck 1.47.2 (1-Jan-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sdb1: 13/65536 files (0.0% non-contiguous), 13020/262144 blocks
+root@debian1:~# resize2fs /dev/sdb1
+resize2fs 1.47.2 (1-Jan-2025)
+Resizing the filesystem on /dev/sdb1 to 523776 (4k) blocks.
+The filesystem on /dev/sdb1 is now 523776 (4k) blocks long.
+
+root@debian1:~# mount /dev/sdb1 /mnt/disk1
+root@debian1:~# df -h /mnt/disk1
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb1       2.0G  284K  1.9G   1% /mnt/disk1
+root@debian1:~# cat /mnt/disk1/test.txt
+Проверка записи на новый диск
