@@ -1,0 +1,10 @@
+root@debian1:/home/vicxiiy# systemctl stop docker docker.socket
+root@debian1:/home/vicxiiy# ./script_passport_v5.sh -o PASSPORT/inventory_stopped.txt
+Done. Report saved to: PASSPORT/inventory_stopped.txt
+root@debian1:/home/vicxiiy# tail -n 5 PASSPORT/inventory_stopped.txt
+LVM не используется
+
+--- Docker ---
+Docker установлен, служба не запущена
+
+root@debian1:/home/vicxiiy# systemctl start docker
