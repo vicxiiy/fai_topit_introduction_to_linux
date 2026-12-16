@@ -122,6 +122,7 @@ mount /dev/sdb1 /mnt/disk1
 </div>
 
 <div align="center">
+
 [ссылка](./files/1_1.log)
 </div>
 
