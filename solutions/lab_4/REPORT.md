@@ -391,14 +391,7 @@ write_section, log_run, usage, die, cleanup. Добавлены разделы �
 «Диски», «Разделы», «Файловые системы», «Точки монтирования» (со сверкой
 с /etc/fstab) и «LVM».
 
-<div align="center">
-  <img src="./photos/1_1.bmp" alt="Скриншот_1" width="700">
-</div>
-
-<div align="center">
-
-[ссылка](./files/1_1.log)
-</div>
+[ссылка на скрипт](./files/script_passport_v4.sh)
 
 Запуск под пользователем без прав (nobody): запуск отклонён
 (Permission denied):
