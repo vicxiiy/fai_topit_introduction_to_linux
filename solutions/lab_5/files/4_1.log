@@ -1,0 +1,17 @@
+root@debian1:~# ls -l /tmp/realdir && cat /tmp/realdir/container.txt
+b95ad6159acbfec1f866a5a8f5897207649c3fdb38029bc5be5b9a0ad46a309a
+host.txt
+total 8
+-rw-r--r-- 1 root root 35 Dec 16 22:37 container.txt
+-rw-rw-r-- 1 root root 23 Dec 16 22:36 host.txt
+Файл из контейнера
+root@debian1:~# docker volume create my_data
+my_data
+root@debian1:~# docker run --rm -v my_data:/data ubuntu bash -c 'echo "Данные в томе" > /data/vol_file.txt'
+root@debian1:~# docker run --rm -v my_data:/data ubuntu cat /data/vol_file.txt
+Данные в томе
+root@debian1:~# docker volume ls
+DRIVER    VOLUME NAME
+local     my_data
+root@debian1:~# docker volume inspect my_data | grep "Mountpoint"
+        "Mountpoint": "/var/lib/docker/volumes/my_data/_data",
