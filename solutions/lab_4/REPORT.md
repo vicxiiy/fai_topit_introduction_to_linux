@@ -118,15 +118,19 @@ mount /dev/sdb1 /mnt/disk1
 4194304 секторов):
 
 <div align="center">
-  <img src="./photos/1_1.bmp" alt="Скриншот 1" width="700">
+  <img src="./photos/1_1.bmp" alt="Скриншот_1" width="700">
 </div>
+
+[ссылка](./files/1_1.log)
 
 Проверка записи файла на новую ФС и вывод df -h (/dev/sdb1 смонтирован в
 /mnt/disk1, размер 974M):
 
 <div align="center">
-  <img src="./screenshots/скрин_2.png" alt="Скриншот 2" width="700">
+  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
+
+[ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 ### Часть 2. Получение информации и изменение параметров файловой системы
 
@@ -134,8 +138,10 @@ mount /dev/sdb1 /mnt/disk1
 Вывод tune2fs -l для неё:
 
 <div align="center">
-  <img src="./screenshots/скрин_3.png" alt="Скриншот 3" width="700">
+  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
+
+[ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 Найденные параметры корневой ФС:
 
@@ -154,15 +160,19 @@ mount /dev/sdb1 /mnt/disk1
 Информация об inode и свободном месте корневого раздела (df -i, df -h):
 
 <div align="center">
-  <img src="./screenshots/скрин_4.png" alt="Скриншот 4" width="700">
+  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
+
+[ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 Изменение доли резервируемых блоков на /dev/sdb1 (tune2fs -m 1).
 Было 13107 блоков (5 %), стало 2621 блок (1 %):
 
 <div align="center">
-  <img src="./screenshots/скрин_5.png" alt="Скриншот 5" width="700">
+  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
 </div>
+
+[ссылка](./files/вывод_who_и_ss_-tnp.log)
 
 ### Часть 3. Изменение размера раздела и файловой системы
 
