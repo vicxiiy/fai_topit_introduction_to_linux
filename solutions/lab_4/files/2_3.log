@@ -1,0 +1,13 @@
+root@debian1:~# tune2fs -l /dev/sdb1 | grep -i "reserved"
+Reserved block count:     13107
+Reserved GDT blocks:      127
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+root@debian1:~# tune2fs -m 1 /dev/sdb1
+tune2fs 1.47.2 (1-Jan-2025)
+Setting reserved blocks percentage to 1% (2621 blocks)
+root@debian1:~# tune2fs -l /dev/sdb1 | grep -i "reserved"
+Reserved block count:     2621
+Reserved GDT blocks:      127
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
