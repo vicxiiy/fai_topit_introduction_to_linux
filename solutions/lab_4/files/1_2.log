@@ -1,0 +1,13 @@
+root@debian1:~# cat /mnt/disk1/test.txt
+Проверка записи на новый диск
+root@debian1:~# df -h
+Filesystem      Size  Used Avail Use% Mounted on
+udev            951M     0  951M   0% /dev
+tmpfs           198M  1.2M  197M   1% /run
+/dev/sda1        19G  6.3G   12G  36% /
+tmpfs           987M   12K  987M   1% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           987M   16K  987M   1% /tmp
+tmpfs           198M  100K  198M   1% /run/user/1000
+/dev/sdb1       974M  284K  906M   1% /mnt/disk1
