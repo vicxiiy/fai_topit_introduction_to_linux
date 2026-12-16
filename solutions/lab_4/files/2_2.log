@@ -1,0 +1,5 @@
+root@debian1:~# df -i / && df -h /
+Filesystem      Inodes  IUsed   IFree IUse% Mounted on
+/dev/sda1      1240320 150822 1089498   13% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        19G  6.3G   12G  36% /
