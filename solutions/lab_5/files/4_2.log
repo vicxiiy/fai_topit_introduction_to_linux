@@ -1,0 +1,42 @@
+root@debian1:~# curl -I http://localhost:8080
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 16 Dec 2026 19:44:08 GMT
+Content-Type: text/html
+Content-Length: 896
+Last-Modified: Wed, 02 Dec 2026 17:52:24 GMT
+Connection: keep-alive
+ETag: "6b105ad8-380"
+Accept-Ranges: bytes
+
+root@debian1:~# ss -ltnp | grep 8080
+LISTEN 0      4096         0.0.0.0:8080      0.0.0.0:*    users:(("docker-proxy",pid=12280,fd=8))
+LISTEN 0      4096            [::]:8080         [::]:*    users:(("docker-proxy",pid=12284,fd=8))
+root@debian1:~# docker rm -f web
+web
+root@debian1:~# docker network create my_network
+09b2cff97909f4e40c2007cd72044f8f645d314450e55a1c46ef6dff6f17092c
+root@debian1:~# docker run -dit --name u1 --network my_network my-ubuntu:1.0
+1a6af57da8eff4924def8e110670c17e67bf68911531bceb21e3035fe237d83f
+root@debian1:~# docker run -dit --name u2 --network my_network my-ubuntu:1.0
+b4c8cc171999f68f7a8a1c409d6434cf969a55384729df6c10f7fdb9ec382eed
+root@debian1:~# docker exec u1 ping -c 2 u2
+PING u2 (172.18.0.3) 56(84) bytes of data.
+64 bytes from u2.my_network (172.18.0.3): icmp_seq=1 ttl=64 time=0.159 ms
+64 bytes from u2.my_network (172.18.0.3): icmp_seq=2 ttl=64 time=0.097 ms
+
+--- u2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1000ms
+rtt min/avg/max/mdev = 0.097/0.128/0.159/0.031 ms
+root@debian1:~# docker network ls
+NETWORK ID     NAME         DRIVER    SCOPE
+fc9d59e67935   bridge       bridge    local
+c115a0f303d3   host         host      local
+09b2cff97909   my_network   bridge    local
+9b6dc30ae0b6   none         null      local
+root@debian1:~# docker network inspect my_network | grep -E '"Name":|"IPv4Address":'
+        "Name": "my_network",
+                "Name": "u1",
+                "IPv4Address": "172.18.0.2/16",
+                "Name": "u2",
+                "IPv4Address": "172.18.0.3/16",
