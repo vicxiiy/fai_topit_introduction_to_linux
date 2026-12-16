@@ -389,11 +389,6 @@ WORDPRESS_DB_PASSWORD=wppass
   <img src="./photos/5_2б.bmp" alt="Скриншот_12" width="700">
 </div>
 
-<div align="center">
-
-[ссылка](./files/5_2б.log)
-</div>
-
 ### Часть 6. Скрипт script_passport_v5.sh
 
 Скрипт получен копированием script_passport_v4.sh. Архитектура и функции
