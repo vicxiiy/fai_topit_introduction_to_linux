@@ -1,0 +1,72 @@
+root@debian1:~# lvcreate -s -L 1G -n snap1 /dev/gr01/lv_linear
+  Logical volume "snap1" created.
+root@debian1:~# lvs gr01
+  LV        VG   Attr       LSize Pool Origin    Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_linear gr01 owi-aos--- 4.00g
+  snap1     gr01 swi-a-s--- 1.00g      lv_linear 0.01
+root@debian1:~# mkdir -p /mnt/snap
+root@debian1:~# mount -o ro /dev/gr01/snap1 /mnt/snap
+root@debian1:~# sleep 8
+root@debian1:~# kill $LIVE_PID
+root@debian1:~# wc -l /mnt/snap/live.txt /mnt/vol1/live.txt
+  35 /mnt/snap/live.txt
+  77 /mnt/vol1/live.txt
+ 112 total
+[1]+  Terminated              ( while true; do
+    date >> /mnt/vol1/live.txt; sleep 3;
+done )
+root@debian1:~# diff -u /mnt/snap/live.txt /mnt/vol1/live.txt
+--- /mnt/snap/live.txt  2026-12-16 14:44:49.225631309 +0300
++++ /mnt/vol1/live.txt  2026-12-16 14:46:56.861224621 +0300
+@@ -33,3 +33,45 @@
+ Wed Dec 16 02:44:43 PM MSK 2026
+ Wed Dec 16 02:44:46 PM MSK 2026
+ Wed Dec 16 02:44:49 PM MSK 2026
++Wed Dec 16 02:44:52 PM MSK 2026
++Wed Dec 16 02:44:55 PM MSK 2026
++Wed Dec 16 02:44:58 PM MSK 2026
++Wed Dec 16 02:45:01 PM MSK 2026
++Wed Dec 16 02:45:04 PM MSK 2026
++Wed Dec 16 02:45:07 PM MSK 2026
++Wed Dec 16 02:45:10 PM MSK 2026
++Wed Dec 16 02:45:13 PM MSK 2026
++Wed Dec 16 02:45:16 PM MSK 2026
++Wed Dec 16 02:45:19 PM MSK 2026
++Wed Dec 16 02:45:22 PM MSK 2026
++Wed Dec 16 02:45:25 PM MSK 2026
++Wed Dec 16 02:45:28 PM MSK 2026
++Wed Dec 16 02:45:31 PM MSK 2026
++Wed Dec 16 02:45:34 PM MSK 2026
++Wed Dec 16 02:45:38 PM MSK 2026
++Wed Dec 16 02:45:41 PM MSK 2026
++Wed Dec 16 02:45:44 PM MSK 2026
++Wed Dec 16 02:45:47 PM MSK 2026
++Wed Dec 16 02:45:50 PM MSK 2026
++Wed Dec 16 02:45:53 PM MSK 2026
++Wed Dec 16 02:45:56 PM MSK 2026
++Wed Dec 16 02:45:59 PM MSK 2026
++Wed Dec 16 02:46:02 PM MSK 2026
++Wed Dec 16 02:46:05 PM MSK 2026
++Wed Dec 16 02:46:08 PM MSK 2026
++Wed Dec 16 02:46:11 PM MSK 2026
++Wed Dec 16 02:46:14 PM MSK 2026
++Wed Dec 16 02:46:17 PM MSK 2026
++Wed Dec 16 02:46:20 PM MSK 2026
++Wed Dec 16 02:46:23 PM MSK 2026
++Wed Dec 16 02:46:26 PM MSK 2026
++Wed Dec 16 02:46:29 PM MSK 2026
++Wed Dec 16 02:46:32 PM MSK 2026
++Wed Dec 16 02:46:35 PM MSK 2026
++Wed Dec 16 02:46:38 PM MSK 2026
++Wed Dec 16 02:46:41 PM MSK 2026
++Wed Dec 16 02:46:44 PM MSK 2026
++Wed Dec 16 02:46:47 PM MSK 2026
++Wed Dec 16 02:46:50 PM MSK 2026
++Wed Dec 16 02:46:53 PM MSK 2026
++Wed Dec 16 02:46:56 PM MSK 2026
+root@debian1:~# umount /mnt/snap
+root@debian1:~# lvremove -y /dev/gr01/snap1
+  Logical volume "snap1" successfully removed.
+root@debian1:~# lvs gr01
+  LV        VG   Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_linear gr01 -wi-ao---- 4.00g
