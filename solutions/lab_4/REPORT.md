@@ -118,7 +118,7 @@ mount /dev/sdb1 /mnt/disk1
 4194304 секторов):
 
 <div align="center">
-  <img src="./screenshots/1_1.png" alt="Скриншот 1" width="700">
+  <img src="./photos/1_1.bmp" alt="Скриншот 1" width="700">
 </div>
 
 Проверка записи файла на новую ФС и вывод df -h (/dev/sdb1 смонтирован в
