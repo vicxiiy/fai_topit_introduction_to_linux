@@ -130,10 +130,13 @@ mount /dev/sdb1 /mnt/disk1
 /mnt/disk1, размер 974M):
 
 <div align="center">
-  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
+  <img src="./photos/1_2.bmp" alt="Скриншот_2" width="700">
 </div>
 
-[ссылка](./files/вывод_who_и_ss_-tnp.log)
+<div align="center">
+
+[ссылка](./files/1_2.log)
+</div>
 
 ### Часть 2. Получение информации и изменение параметров файловой системы
 
@@ -141,10 +144,13 @@ mount /dev/sdb1 /mnt/disk1
 Вывод tune2fs -l для неё:
 
 <div align="center">
-  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
+  <img src="./photos/2_1.bmp" alt="Скриншот_3" width="700">
 </div>
 
-[ссылка](./files/вывод_who_и_ss_-tnp.log)
+<div align="center">
+
+[ссылка](./files/2_1.log)
+</div>
 
 Найденные параметры корневой ФС:
 
@@ -163,19 +169,25 @@ mount /dev/sdb1 /mnt/disk1
 Информация об inode и свободном месте корневого раздела (df -i, df -h):
 
 <div align="center">
-  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
+  <img src="./photos/2_2.bmp" alt="Скриншот_4" width="700">
 </div>
 
-[ссылка](./files/вывод_who_и_ss_-tnp.log)
+<div align="center">
+
+[ссылка](./files/2_2.log)
+</div>
 
 Изменение доли резервируемых блоков на /dev/sdb1 (tune2fs -m 1).
 Было 13107 блоков (5 %), стало 2621 блок (1 %):
 
 <div align="center">
-  <img src="./screenshots/Вывод_who_и_ss.png" alt="Скриншот 2" width="700">
+  <img src="./photos/2_3.bmp" alt="Скриншот_5" width="700">
 </div>
 
-[ссылка](./files/вывод_who_и_ss_-tnp.log)
+<div align="center">
+
+[ссылка](./files/2_3.log)
+</div>
 
 ### Часть 3. Изменение размера раздела и файловой системы
 
@@ -183,7 +195,12 @@ mount /dev/sdb1 /mnt/disk1
 с сектора 2048, заканчивается на 2099199, размер 1 ГБ (2097152 секторов):
 
 <div align="center">
-  <img src="./screenshots/скрин_6.png" alt="Скриншот 6" width="700">
+  <img src="./photos/3_1.bmp" alt="Скриншот_6" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/3_1.log)
 </div>
 
 Раздел удалён и создан заново (начало 2048, конец до конца диска, на
@@ -193,7 +210,12 @@ resize2fs (ФС выросла с 262144 до 523776 блоков по 4 КБ), 
 монтирование; файл из Части 1 цел, размер ФС 2.0G:
 
 <div align="center">
-  <img src="./screenshots/скрин_7.png" alt="Скриншот 7" width="700">
+  <img src="./photos/3_2.bmp" alt="Скриншот_7" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/3_2.log)
 </div>
 
 ### Часть 4. Логические тома LVM
@@ -227,14 +249,24 @@ mount /dev/gr01/lv_linear /mnt/vol1   # /mnt/vol2, /mnt/vol3 аналогичн�
 свободно 1.98 ГБ:
 
 <div align="center">
-  <img src="./screenshots/скрин_8.png" alt="Скриншот 8" width="700">
+  <img src="./photos/4_1.bmp" alt="Скриншот_8" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/4_1.log)
 </div>
 
 Расширение lv_linear. Состояние до: lv_linear 3.00g, ФС 2.9G
 (диск sdi1 ещё не входит в VG):
 
 <div align="center">
-  <img src="./screenshots/скрин_9.png" alt="Скриншот 9" width="700">
+  <img src="./photos/4_2.bmp" alt="Скриншот_9" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/4_2.log)
 </div>
 
 Команды расширения (том не размонтировался):
@@ -248,7 +280,12 @@ lvextend -r -L +1G /dev/gr01/lv_linear
 свободно <1.99g (нужно для снапшота в Части 6):
 
 <div align="center">
-  <img src="./screenshots/скрин_10.png" alt="Скриншот 10" width="700">
+  <img src="./photos/4_3.bmp" alt="Скриншот_10" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/4_3.log)
 </div>
 
 ### Часть 5. Автоматическое монтирование
@@ -263,7 +300,12 @@ findmnt --verify. После перезагрузки ВМ все три том�
 stripe=32), /mnt/vol3:
 
 <div align="center">
-  <img src="./screenshots/скрин_11.png" alt="Скриншот 11" width="700">
+  <img src="./photos/5_1.bmp" alt="Скриншот_11" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/5_1.log)
 </div>
 
 ### Часть 6. Отказоустойчивость и снапшоты
@@ -283,7 +325,12 @@ Linux LVM), pvcreate, vgextend, lvconvert --repair, vgreduce
 собрано на устройствах /dev/sdh1 и /dev/sdi1:
 
 <div align="center">
-  <img src="./screenshots/скрин_12.png" alt="Скриншот 12" width="700">
+  <img src="./photos/6_1.bmp" alt="Скриншот_12" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/6_1.log)
 </div>
 
 Последовательность команд сценария А:
@@ -309,7 +356,12 @@ lvs -a -o name,copy_percent,devices gr03
 размонтирован и удалён (lvremove), в gr01 остался только lv_linear:
 
 <div align="center">
-  <img src="./screenshots/скрин_13.png" alt="Скриншот 13" width="700">
+  <img src="./photos/6_2.bmp" alt="Скриншот_13" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/6_2.log)
 </div>
 
 Команды сценария Б:
@@ -339,13 +391,25 @@ write_section, log_run, usage, die, cleanup. Добавлены разделы �
 «Диски», «Разделы», «Файловые системы», «Точки монтирования» (со сверкой
 с /etc/fstab) и «LVM».
 
-[ссылка на скрипт](./files/script_passport_v4.sh)
+<div align="center">
+  <img src="./photos/1_1.bmp" alt="Скриншот_1" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/1_1.log)
+</div>
 
 Запуск под пользователем без прав (nobody): запуск отклонён
 (Permission denied):
 
 <div align="center">
-  <img src="./screenshots/скрин_14.png" alt="Скриншот 14" width="700">
+  <img src="./photos/7_1.bmp" alt="Скриншот_14" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/7_1.log)
 </div>
 
 Два запуска от root, проверка удаления временных файлов (ls pp_\*.tmp
@@ -354,7 +418,12 @@ write_section, log_run, usage, die, cleanup. Добавлены разделы �
 монтирования, незамонтированная запись fstab для /dev/sr0):
 
 <div align="center">
-  <img src="./screenshots/скрин_15.png" alt="Скриншот 15" width="700">
+  <img src="./photos/7_2.bmp" alt="Скриншот_15" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/7_2.log)
 </div>
 
 Запуск на системе без LVM (утилита pvs временно переименована в pvs.bak,
@@ -362,7 +431,12 @@ write_section, log_run, usage, die, cleanup. Добавлены разделы �
 не ошибку:
 
 <div align="center">
-  <img src="./screenshots/скрин_16.png" alt="Скриншот 16" width="700">
+  <img src="./photos/7_3.bmp" alt="Скриншот_16" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/7_3.log)
 </div>
 
 Итоги проверки скрипта:
@@ -407,8 +481,8 @@ inode.
 
 ```bash
 umount /mnt/disk1
-fdisk -l /dev/sdb          # запомнить начальный сектор (2048)
-fdisk /dev/sdb             # d, n (тот же старт 2048, конец до края диска), ответ N на удаление сигнатуры, w
+fdisk -l /dev/sdb         
+fdisk /dev/sdb            
 e2fsck -f /dev/sdb1
 resize2fs /dev/sdb1
 mount /dev/sdb1 /mnt/disk1
