@@ -107,7 +107,12 @@ docker system info. Версия Docker Engine 29.10.2, драйвер хран�
 (Storage Driver) overlayfs, на момент проверки 1 контейнер и 1 образ:
 
 <div align="center">
-  <img src="./screenshots/скрин_1.png" alt="Скриншот 1" width="700">
+  <img src="./photos/1_1.bmp" alt="Скриншот_1" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/1_1.log)
 </div>
 
 Шаги, которые выполнил Docker при `docker run hello-world` (по выводу):
@@ -127,7 +132,12 @@ docker system info. Версия Docker Engine 29.10.2, драйвер хран�
 Exited (0):
 
 <div align="center">
-  <img src="./screenshots/скрин_2.png" alt="Скриншот 2" width="700">
+  <img src="./photos/2_1.bmp" alt="Скриншот_2" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/2_1.log)
 </div>
 
 Остальные способы запуска:
@@ -149,14 +159,24 @@ docker exec -it web2 bash
 containerd-shim(9865) → nginx(9887) → nginx(9934):
 
 <div align="center">
-  <img src="./screenshots/скрин_3.png" alt="Скриншот 3" width="700">
+  <img src="./photos/2_2.bmp" alt="Скриншот_3" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/2_2.log)
 </div>
 
 Статистика ресурсов и ограничения контейнера web3: лимит памяти 256 МиБ
 (Memory = 268435456 байт), IP-адрес 172.17.0.3:
 
 <div align="center">
-  <img src="./screenshots/скрин_4.png" alt="Скриншот 4" width="700">
+  <img src="./photos/2_3.bmp" alt="Скриншот_4" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/2_3.log)
 </div>
 
 Однострочник из задания 8 (запрос подтверждения, удаление всех контейнеров
@@ -171,7 +191,12 @@ read -rp "Type 'I AM SURE' to delete all containers: " ans; if [ "$ans" = "I AM 
 когда контейнеров уже нет, не выдаёт ошибку (благодаря `xargs -r`):
 
 <div align="center">
-  <img src="./screenshots/скрин_10.png" alt="Скриншот 10" width="700">
+  <img src="./photos/2_4.bmp" alt="Скриншот_5" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/2_4.log)
 </div>
 
 Разница между командами: `docker create` только создаёт контейнер
@@ -188,7 +213,12 @@ read -rp "Type 'I AM SURE' to delete all containers: " ans; if [ "$ans" = "I AM 
 исходный образ не изменился:
 
 <div align="center">
-  <img src="./screenshots/скрин_5.png" alt="Скриншот 5" width="700">
+  <img src="./photos/3_1.bmp" alt="Скриншот_6" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/3_1.log)
 </div>
 
 Остальные шаги:
@@ -212,7 +242,12 @@ CMD ["/bin/bash"]
 (docker images и docker image history для обоих):
 
 <div align="center">
-  <img src="./screenshots/скрин_6.png" alt="Скриншот 6" width="700">
+  <img src="./photos/3_2.bmp" alt="Скриншот_7" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/3_2.log)
 </div>
 
 Сравнение my_ubuntu_nano (commit) и my-ubuntu:1.0 (Dockerfile):
@@ -240,7 +275,12 @@ CMD ["/bin/bash"]
 /var/lib/docker/volumes/my_data/_data:
 
 <div align="center">
-  <img src="./screenshots/скрин_7.png" alt="Скриншот 7" width="700">
+  <img src="./photos/4_1.bmp" alt="Скриншот_8" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/4_1.log)
 </div>
 
 **Копирование** файла между хостом и контейнером выполнялось командой
@@ -254,7 +294,12 @@ CMD ["/bin/bash"]
 (172.18.0.2) и u2 (172.18.0.3):
 
 <div align="center">
-  <img src="./screenshots/скрин_8.png" alt="Скриншот 8" width="700">
+  <img src="./photos/4_2.bmp" alt="Скриншот_9" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/4_2.log)
 </div>
 
 Контейнеры, том и сеть этой части удалены по именам.
@@ -295,7 +340,12 @@ wp_web ≈ 75 МиБ. `curl -I http://localhost:8080` вернул 302 с пер
 /wp-admin/install.php (WordPress ждёт первоначальной настройки):
 
 <div align="center">
-  <img src="./screenshots/скрин_9.png" alt="Скриншот 9" width="700">
+  <img src="./photos/5_1a.bmp" alt="Скриншот_10" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/5_1a.log)
 </div>
 
 #### Блок Б. Пересоздание с ограничениями и файлами конфигурации
@@ -308,7 +358,12 @@ Memory = 536870912 (512 МиБ) и NanoCpus = 500000000 (0.5 ядра), сайт
 отвечает HTTP/1.1 200 OK:
 
 <div align="center">
-  <img src="./screenshots/скрин_11.png" alt="Скриншот 11" width="700">
+  <img src="./photos/5_2.bmp" alt="Скриншот_11" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/5_2.log)
 </div>
 
 Содержимое env-файлов (учебные значения):
@@ -331,7 +386,12 @@ WORDPRESS_DB_PASSWORD=wppass
 созданная в Блоке А, сохранилась после пересоздания контейнеров:
 
 <div align="center">
-  <img src="./screenshots/скрин_12.png" alt="Скриншот 12" width="700">
+  <img src="./photos/5_2б.bmp" alt="Скриншот_12" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/5_2б.log)
 </div>
 
 ### Часть 6. Скрипт script_passport_v5.sh
@@ -342,7 +402,10 @@ WORDPRESS_DB_PASSWORD=wppass
 наличия команды docker, проверка службы (systemctl is-active docker),
 версии клиента и сервера, образы и запущенные контейнеры (docker … --format).
 
+<div align="center">
+  
 [ссылка на скрипт](./files/script_passport_v5.sh)
+</div>
 
 **Состояние 1. Docker работает с контейнерами.** В отчёте указаны версии
 клиента и сервера (29.10.2), список образов и запущенные контейнеры wp_web и
@@ -350,7 +413,12 @@ wp_db. В логе добавлена строка о запуске с форм
 остались от запусков версии v3):
 
 <div align="center">
-  <img src="./screenshots/скрин_13.png" alt="Скриншот 13" width="700">
+  <img src="./photos/6_1.bmp" alt="Скриншот_13" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/6_1.log)
 </div>
 
 **Состояние 2. Служба остановлена** (`systemctl stop docker docker.socket`).
@@ -358,7 +426,12 @@ wp_db. В логе добавлена строка о запуске с форм
 не запущена»:
 
 <div align="center">
-  <img src="./screenshots/скрин_14.png" alt="Скриншот 14" width="700">
+  <img src="./photos/6_2.bmp" alt="Скриншот_14" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/6_2.log)
 </div>
 
 **Состояние 3. Docker не установлен** (бинарник docker временно
@@ -366,7 +439,12 @@ wp_db. В логе добавлена строка о запуске с форм
 установлен», скрипт отработал штатно:
 
 <div align="center">
-  <img src="./screenshots/скрин_15.png" alt="Скриншот 15" width="700">
+  <img src="./photos/6_3.bmp" alt="Скриншот_15" width="700">
+</div>
+
+<div align="center">
+
+[ссылка](./files/6_3.log)
 </div>
 
 | **Состояние** | **Содержимое раздела «Docker»** | **Скрин** |
