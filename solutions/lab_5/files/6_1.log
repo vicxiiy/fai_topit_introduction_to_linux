@@ -1,0 +1,29 @@
+root@debian1:/home/vicxiiy# cat PASSPORT/passport.log
+2026-12-02 13:17:29 script_passport_v3.sh run by vicxiiy, report format v3, report: PASSPORT/inventory.txt
+2026-12-02 13:17:49 script_passport_v3.sh run by vicxiiy, report format v3, report: PASSPORT/inventory.txt
+2026-12-16 23:27:22 script_passport_v5.sh run by root, report format v5, report: PASSPORT/inventory.txt
+root@debian1:/home/vicxiiy# tail -n 25 PASSPORT/inventory.txt
+
+Unmounted /etc/fstab entries:
+  /dev/sr0 -> /media/cdrom0 (udf,iso9660) [NOT MOUNTED]
+
+--- LVM ---
+LVM не используется
+
+--- Docker ---
+Client version: 29.10.2
+Server version: 29.10.2
+
+Images:
+REPOSITORY   TAG                ID            SIZE
+my-ubuntu    1.0                a21c4668320f  121MB
+nginx        latest             de707b1306d4  255MB
+mysql        8.0                7dcddc01f13b  1.1GB
+hello-world  latest             8c1bdbe92e92  25.9kB
+wordpress    6.8-php8.3-apache  30bff39330d1  1.06GB
+ubuntu       latest             a8417def3fc3  163MB
+
+Running containers:
+ID            NAME    IMAGE                        STATUS        PORTS
+e1acc63d46b8  wp_web  wordpress:6.8-php8.3-apache  Up 6 minutes  0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+762615532bd3  wp_db   mysql:8.0                    Up 9 minutes  3306/tcp, 33060/tcp
