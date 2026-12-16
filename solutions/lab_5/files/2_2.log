@@ -1,0 +1,16 @@
+root@debian1:~# docker top web2
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                9887                9865                0                   22:02               ?                   00:00:00            nginx: master process nginx -g daemon off;
+tss                 9934                9887                0                   22:02               ?                   00:00:00            nginx: worker process
+root@debian1:~# ps -ef | grep '[n]ginx'
+root        9887    9865  0 22:02 ?        00:00:00 nginx: master process nginx -g daemon off;
+tss         9934    9887  0 22:02 ?        00:00:00 nginx: worker process
+root       10069   10047  0 22:02 ?        00:00:00 nginx: master process nginx -g daemon off;
+tss        10114   10069  0 22:02 ?        00:00:00 nginx: worker process
+root@debian1:~# PID=$(docker inspect -f '{{.State.Pid}}' web2)
+root@debian1:~# echo "Host PID: $PID"
+Host PID: 9887
+root@debian1:~# grep NSpid /proc/$PID/status
+NSpid:  9887    1
+root@debian1:~# pstree -sp $PID
+systemd(1)───containerd-shim(9865)───nginx(9887)───nginx(9934)
